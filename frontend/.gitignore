@@ -1,0 +1,8 @@
+target/
+*.class
+almacen_documentos/
+node_modules/
+dist/
+.angular/
+.vscode/
+*.log
